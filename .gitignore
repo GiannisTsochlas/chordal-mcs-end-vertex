@@ -22,3 +22,6 @@ dist/
 # --- Drafts / presentations kept out of the public repo ---
 thesis_formatted_v2.docx
 ixni_ektelesis_MCS_UltrA.pptx
+
+# --- Hand-worked examples (kept local only) ---
+handwriting_Examples/

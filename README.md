@@ -20,7 +20,6 @@ Python implementation of the **MCS end-vertex problem** on chordal graphs: given
 | `thesis_final.pdf` | Final thesis text |
 | `Presentation.pptx` | Thesis defense presentation |
 | `ixni_ektelesis_MCS_UltrA_me_kodika.pptx` | Execution trace of MCS-Ultra with code |
-| `handwriting_Examples/` | Hand-worked examples (path5, random10 seed 7, graph 1.1) |
 | `benchmarks_thesis.xlsx`, `update_benchmarks_excel.bat` | Benchmark workbook and the script that regenerates it (Windows) |
 
 ## Installation
