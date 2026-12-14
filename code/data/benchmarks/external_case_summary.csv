@@ -1,0 +1,45 @@
+track,case_id,case_label,source_name,n,m,target,target_kind,target_label,solver_2026_decision,baseline_2022_decision,reference_late_decision,solver_2026_runtime_ms,baseline_2022_runtime_ms,reference_late_runtime_ms
+bn,asia,asia,Asia,8,11,asia,positive_end_vertex,positive-end-vertex,True,True,True,0.5410333333960201,0.4108999999819692,0.18526666667639802
+bn,asia,asia,Asia,8,11,dysp,negative_simplicial,negative-simplicial,False,False,False,0.760933333367575,0.5024333333949471,0.1458666667228196
+bn,asia,asia,Asia,8,11,bronc,negative_non_simplicial,negative-non-simplicial,False,False,False,0.2454333333237931,0.2471333332323411,0.1523000000815955
+bn,child,child,Child,20,32,CO2Report,positive_end_vertex,positive-end-vertex,True,True,True,0.972133333258777,0.8256999999503023,0.3990999999435492
+bn,child,child,Child,20,32,CO2,negative_non_simplicial,negative-non-simplicial,False,False,False,0.38336666671057174,0.3803000000364894,0.4806333333059835
+bn,alarm,alarm,ALARM,37,70,MINVOLSET,positive_end_vertex,positive-end-vertex,True,True,True,2.1288666666047598,1.4969666666881192,0.7480666666500232
+bn,alarm,alarm,ALARM,37,70,ARTCO2,negative_non_simplicial,negative-non-simplicial,False,False,False,0.7082333333225203,0.8647333333252997,0.6511666666331924
+bn,insurance,insurance,INSURANCE,27,96,OtherCar,positive_end_vertex,positive-end-vertex,True,True,True,1.4893333335142718,1.2537000000065746,0.5912666667124237
+bn,insurance,insurance,INSURANCE,27,96,Accident,negative_non_simplicial,negative-non-simplicial,False,False,False,0.9261666666589008,0.7090000000668321,0.47836666658440663
+bn,water,water,WATER,32,170,CKNI_12_45,positive_end_vertex,positive-end-vertex,True,True,True,2.0121666666454985,1.7738333332696736,0.9292999999767441
+bn,water,water,WATER,32,170,CBODD_12_00,negative_non_simplicial,negative-non-simplicial,False,False,False,1.1962333333030983,0.757166666668733,0.6030666665992612
+bn,hailfinder,hailfinder,HAILFINDER,56,115,N0_7muVerMo,positive_end_vertex,positive-end-vertex,True,True,True,2.65539999994265,2.2679333333144314,1.1656999999255884
+bn,hailfinder,hailfinder,HAILFINDER,56,115,AMCINInScen,negative_non_simplicial,negative-non-simplicial,False,False,False,1.1579333333126367,1.2273000000580698,1.0969333334287512
+bn,hepar2,hepar2,HEPAR2,70,161,amylase,positive_end_vertex,positive-end-vertex,True,True,True,3.074166666616899,4.435999999941487,1.9820666666419129
+bn,hepar2,hepar2,HEPAR2,70,161,ChHepatitis,negative_non_simplicial,negative-non-simplicial,False,False,False,1.207666666687146,1.1961666667351285,2.50693333335524
+bn,win95pts,win95pts,WIN95PTS,76,253,PrtStatMem,positive_end_vertex,positive-end-vertex,True,True,True,3.6808666667032717,3.6753666666603144,1.835366666682603
+bn,win95pts,win95pts,WIN95PTS,76,253,AppData,negative_non_simplicial,negative-non-simplicial,False,False,False,1.7145000000103512,1.5504666667614704,1.637800000101682
+sparse,will57,WILL57,WILL57,57,134,15,positive_end_vertex,positive-end-vertex,True,True,True,2.6226333332791305,2.7254000000690817,1.367666666662141
+sparse,will57,WILL57,WILL57,57,134,1,negative_non_simplicial,negative-non-simplicial,False,False,False,1.3973666666515783,1.2547333334017214,1.1196333333979662
+sparse,bcsstk03,BCSSTK03,BCSSTK03,112,272,112,positive_end_vertex,positive-end-vertex,True,True,True,4.460666666697459,4.1492333332371345,2.615433333327625
+sparse,bcsstk03,BCSSTK03,BCSSTK03,112,272,10,negative_non_simplicial,negative-non-simplicial,False,False,False,1.8159999999625143,1.9204000000172528,2.3455999998986954
+sparse,nos4,NOS4,NOS4,100,534,91,positive_end_vertex,positive-end-vertex,True,True,True,5.761833333356965,6.523666666604792,3.0188666666314625
+sparse,nos4,NOS4,NOS4,100,534,1,negative_non_simplicial,negative-non-simplicial,False,False,False,2.5425000000420064,2.2668333333513146,2.672466666657177
+sparse,ash85,ASH85,ASH85,85,431,63,positive_end_vertex,positive-end-vertex,True,True,True,4.833433333412056,4.739733333356829,2.584466666727773
+sparse,ash85,ASH85,ASH85,85,431,10,negative_non_simplicial,negative-non-simplicial,False,False,False,1.9608999999339478,1.897099999951024,2.1548333333309224
+sparse,can_61,CAN-61,CAN 61,61,300,58,positive_end_vertex,positive-end-vertex,True,True,True,4.382133333365346,3.2501333334190954,1.7858333333151677
+sparse,can_61,CAN-61,CAN 61,61,300,10,negative_non_simplicial,negative-non-simplicial,False,False,False,1.4443333333626167,1.5449333332829458,1.281900000094538
+sparse,dwt_72,DWT-72,DWT 72,72,112,15,positive_end_vertex,positive-end-vertex,True,True,True,2.9106999999536733,2.968799999962357,1.908666666698385
+sparse,dwt_72,DWT-72,DWT 72,72,112,11,negative_non_simplicial,negative-non-simplicial,False,False,False,1.4837666666001799,1.1977333332803635,1.679599999988568
+sparse,steam3,STEAM3,STEAM3,80,424,77,positive_end_vertex,positive-end-vertex,True,True,True,4.400633333337585,4.520600000053794,2.4316333333445073
+sparse,steam3,STEAM3,STEAM3,80,424,10,negative_non_simplicial,negative-non-simplicial,False,False,False,1.7761333333510265,1.7551333332903596,2.0789333332989677
+sparse,can_73,CAN-73,CAN 73,73,316,21,positive_end_vertex,positive-end-vertex,True,True,True,3.5657666667248122,4.654700000022179,2.696200000021539
+sparse,can_73,CAN-73,CAN 73,73,316,1,negative_non_simplicial,negative-non-simplicial,False,False,False,1.6389000000647986,1.5441666667660077,2.350333333273132
+sparse,dwt_87,DWT-87,DWT 87,87,326,87,positive_end_vertex,positive-end-vertex,True,True,True,4.585433333280283,5.425433333357432,2.43946666660122
+sparse,dwt_87,DWT-87,DWT 87,87,326,1,negative_non_simplicial,negative-non-simplicial,False,False,False,1.963266666659062,2.9111333334033893,2.656666666704647
+interval,refgene_chr17_dense80,refgene-chr17,UCSC refGene chr17 dense slice,80,970,NM_002522@chr17:80466833-80476607,positive_end_vertex,positive-end-vertex,True,True,True,4.641500000010031,3.5741000000750014,3.6273000000619504
+interval,refgene_chr17_dense80,refgene-chr17,UCSC refGene chr17 dense slice,80,970,NM_001080395@chr17:81117295-81166221,negative_non_simplicial,negative-non-simplicial,False,False,False,1.9812666667651986,2.2642999999789026,2.784899999899911
+interval,refgene_chr19_dense80,refgene-chr19,UCSC refGene chr19 dense slice,80,2295,NM_001080421@chr19:17601327-17688199,positive_end_vertex,positive-end-vertex,True,True,True,5.719533333300812,6.447233333346958,6.050566666620701
+interval,refgene_chr22_dense80,refgene-chr22,UCSC refGene chr22 dense slice,80,874,NM_003277@chr22:19523026-19525337,positive_end_vertex,positive-end-vertex,True,True,True,3.5108666666019417,5.386233333259345,4.7043333333173605
+interval,refgene_chr22_dense80,refgene-chr22,UCSC refGene chr22 dense slice,80,874,NM_000754@chr22:19941771-19969975,negative_non_simplicial,negative-non-simplicial,False,False,False,1.69300000000779,1.5778000000257937,3.115066666699325
+interval,refgene_chrX_medium80,refgene-chrX-medium,UCSC refGene chrX medium-overlap slice,80,442,NM_001522@chrX:109372905-109482086,positive_end_vertex,positive-end-vertex,True,True,True,2.9841666666167534,3.239700000070419,2.8265333334426637
+interval,refgene_chrX_medium80,refgene-chrX-medium,UCSC refGene chrX medium-overlap slice,80,442,NM_001171689@chrX:110194185-110440233,negative_non_simplicial,negative-non-simplicial,False,False,False,1.2526999999712036,1.1545666667795256,2.4095333333207236
+interval,refgene_chr6_low80,refgene-chr6-low,UCSC refGene chr6 low-overlap slice,80,205,NM_001257357@chr6:36697825-36733184,positive_end_vertex,positive-end-vertex,True,True,True,3.4179666666508033,3.194900000001629,2.796333333283959
+interval,refgene_chr6_low80,refgene-chr6-low,UCSC refGene chr6 low-overlap slice,80,205,NM_001162900@chr6:37217321-37258144,negative_non_simplicial,negative-non-simplicial,False,False,False,0.9142333333329589,0.9406666666412397,2.7519333333051086

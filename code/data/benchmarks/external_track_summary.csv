@@ -1,0 +1,4 @@
+track,track_label,chordal_input_origin,case_count,n_range,mean_pre_chordal_m,mean_derived_m,mean_preprocessing_edges_added,mean_completion_edges_added,positive_runtime_ms,negative_runtime_ms
+bn,BN-derived,derived,8,8-76,97.5,113.5,35.25,16,2.0692458333352683,0.9222740740773993
+interval,Interval-native,native,5,80-80,957.2,957.2,0,0,4.054806666636068,1.4603000000192878
+sparse,Sparse-derived,derived,9,57-112,220.33333333333334,316.55555555555554,0,96.22222222222223,4.169248148156368,1.7803518518475256

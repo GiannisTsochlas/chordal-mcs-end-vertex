@@ -1,0 +1,7 @@
+solver_name,total_cases,agreement_rate,positive_recall,negative_specificity
+solver_2026,392,1.0,1.0,1.0
+baseline_2022,392,1.0,1.0,1.0
+plain_min,392,0.42346938775510207,0.0,1.0
+plain_max,392,0.42346938775510207,0.0,1.0
+reference_late,392,1.0,1.0,1.0
+reference_early,392,0.5025510204081632,0.13716814159292035,1.0

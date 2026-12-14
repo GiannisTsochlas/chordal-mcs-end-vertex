@@ -1,0 +1,64 @@
+{
+  "generated_at_utc": "2026-04-13T17:46:41.318347+00:00",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "config": {
+    "scaling_sizes": [
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "family_sizes": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "correctness_sizes": [
+      6,
+      8
+    ],
+    "repetitions": 5,
+    "baseline_repetitions": 3,
+    "base_seed": 0,
+    "families": [
+      "path",
+      "complete",
+      "split",
+      "clique_chain",
+      "random_sparse",
+      "random_dense",
+      "disconnected_mixed"
+    ],
+    "external_case_ids": [
+      "asia",
+      "child",
+      "alarm",
+      "insurance",
+      "water",
+      "hailfinder",
+      "hepar2",
+      "win95pts",
+      "will57",
+      "bcsstk03",
+      "nos4",
+      "ash85",
+      "can_61",
+      "dwt_72",
+      "steam3",
+      "can_73",
+      "dwt_87",
+      "refgene_chr17_dense80",
+      "refgene_chr19_dense80",
+      "refgene_chr22_dense80",
+      "refgene_chrX_medium80",
+      "refgene_chr6_low80"
+    ]
+  }
+}
